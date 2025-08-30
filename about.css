@@ -1,0 +1,62 @@
+
+
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+
+.About h1{
+    text-align: center;
+    color: chocolate;
+    margin-top: 20px;
+}
+
+
+.about-section {
+    display: flex;
+}
+
+
+img{
+    max-width: 100%;
+}
+
+.image-section img {
+    width: 600px;
+    height: auto;
+    margin-top: 60%;
+    margin-left: 35%;
+    padding: 20px;
+}
+
+.content{
+    margin-left: 300px;
+    padding-top: 16%;
+}
+
+.content h3{
+    font-size: 20px;
+    color: chocolate;
+    margin-block: 20px;
+}
+.content {
+    letter-spacing: 4px;
+    font-size: 15px;
+    line-height: 20px;
+}
+
+button{
+   margin-top: 20px;
+   color: chocolate;
+   background-color: chartreuse;
+   font-size: 30px;
+   box-sizing: 2px solid green;
+}
+
+.icons {
+    margin-top: 20px; 
+}
+
